@@ -1,1 +1,1 @@
-export default { logoUrl: "./client/public/brand/cons.png" };
+export default { logoUrl: "./client/public/brand/wallet.png" };

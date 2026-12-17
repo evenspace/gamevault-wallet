@@ -1,5 +1,5 @@
 /**
- * cons GameVault – My Wallet
+ * GameVault – My Wallet
  * Design: Premium dark-purple, Inter font, card-based layout
  * Market: Philippines (PHP), Settlement rate 1 Diamond = ₱0.58
  * Tabs: Top Up / Income / Withdraw
@@ -357,13 +357,13 @@ function BillModal({
       <div className="overflow-y-auto px-6 py-5 flex flex-col gap-4">
         {/* Order summary */}
         <div className="bg-gray-50 border border-gray-100 rounded-2xl p-5">
-          <p className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">cons Coins Recharge</p>
+          <p className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">Coins Recharge</p>
           <div className="flex items-center gap-4 pb-4 border-b border-gray-100 mb-4">
             <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-purple-600 to-purple-400 flex items-center justify-center text-2xl flex-shrink-0">
               🪙
             </div>
             <div className="flex-1">
-              <p className="font-bold text-gray-900">cons GameVault Coins</p>
+              <p className="font-bold text-gray-900">GameVault Coins</p>
               <p className="text-xs text-gray-400 mt-0.5">Top-up · Non-refundable</p>
             </div>
             <span className="font-extrabold text-purple-600 text-lg">
@@ -475,7 +475,7 @@ function CashierModal({
             </div>
             <div className="flex-1 min-w-0">
               <p className="text-sm font-semibold text-gray-900 truncate">
-                cons GameVault {pack.coins.toLocaleString()} Coins
+                GameVault {pack.coins.toLocaleString()} Coins
               </p>
               <p className="text-xs text-gray-400 mt-0.5">Order #{orderId}</p>
             </div>
@@ -1161,7 +1161,7 @@ export default function Home() {
             className="w-9 h-9 rounded-[9px] flex items-center justify-center text-white font-black text-xs flex-shrink-0"
             style={{ background: "linear-gradient(135deg,#6c3de8,#a855f7)" }}
           >
-            cons
+            <Wallet className="w-5 h-5" aria-hidden="true" />
           </div>
           <span className="text-[17px] font-extrabold text-gray-900 tracking-tight">GameVault</span>
         </div>
@@ -1266,7 +1266,7 @@ export default function Home() {
             {[
               {
                 cls: "from-purple-700 to-purple-500",
-                label: "cons Coins Balance",
+                label: "Coins Balance",
                 icon: "🪙",
                 amount: "350",
                 unit: "Coins",
@@ -1355,10 +1355,10 @@ export default function Home() {
                     </div>
                     <div>
                       <p className="font-bold text-gray-900">GamerPro_88</p>
-                      <p className="text-xs text-gray-400 mt-0.5">cons ID: 10248576</p>
+                      <p className="text-xs text-gray-400 mt-0.5">ID: 10248576</p>
                     </div>
                     <div className="ml-auto text-right">
-                      <p className="text-[10.5px] text-gray-400 uppercase tracking-wide mb-1">cons Coins</p>
+                      <p className="text-[10.5px] text-gray-400 uppercase tracking-wide mb-1">Coins</p>
                       <p className="text-xl font-extrabold text-purple-700">🪙 350</p>
                     </div>
                   </div>
@@ -1395,7 +1395,7 @@ export default function Home() {
                         : "Select a package to continue"}
                     </button>
                     <p className="text-xs text-gray-400 leading-relaxed max-w-xs">
-                      By completing this purchase, you agree to our Top-Up Terms. cons Coins are non-refundable.
+                      By completing this purchase, you agree to our Top-Up Terms. Coins are non-refundable.
                     </p>
                   </div>
 
